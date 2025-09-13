@@ -1,0 +1,360 @@
+/* Reset y fuentes gruesas */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, p, h1, h2, h3, h4, h5, h6, span, a {
+  font-weight: bold;
+}
+
+body, html {
+  font-family: 'Cormorant', serif;
+  color: black;
+  background: white;
+  display: flex;
+  justify-content: center;
+}
+
+.mobile-container {
+  width: 100%;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  background: white;
+}
+
+section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 20px;
+  position: relative;
+  background: white;
+}
+
+p {
+  margin: 12px 0;
+  line-height: 1.5;
+  font-size: 1.1em;
+}
+
+/* ===================== */
+/* Botón música y texto en pantalla 1 */
+.control-musica {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-musica {
+  background: #90b8cf; /* círculo celeste */
+  color: white;        /* icono en blanco */
+  border: none;        /* sin borde */
+  border-radius: 50%;  /* círculo perfecto */
+  width: 50px;
+  height: 50px;
+  font-size: 1.5em;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.btn-musica:hover {
+  transform: scale(1.1);
+}
+
+.texto-reproduce {
+  font-size: 1em;
+  color: #000;
+}
+
+/* ===================== */
+/* Animaciones de texto e iconos */
+.texto-animado, .icono-animado {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.texto-animado.mostrar, .icono-animado.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===================== */
+/* Fondos y secciones (manteniendo tu estructura) */
+.intro {
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: url("img/fondo1.png") no-repeat center top;
+  background-size: contain;
+}
+
+.celebracion-principal {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  padding: 20px;
+}
+
+.texto-principal {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.fondo3 {
+  position: absolute;
+  left: 0;
+  top: 50px;
+  width: 300px;
+  max-width: 60%;
+  height: auto;
+  z-index: 1;
+  opacity: 0.8;
+}
+
+.celebracion-principal h2,
+.celebracion-principal h3 {
+  color: #cc8286;
+  font-family: 'WindSong', cursive;
+  font-size: 2em;
+  margin: 15px 0;
+}
+
+.lugar-evento {
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.icono-lugar {
+  background: #90b8cf;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icono-lugar img {
+  width: 25px;
+  height: 25px;
+}
+
+.btn-ubicacion {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  color: #90b8cf;
+  border: 1.5px solid #90b8cf;
+  border-radius: 30px;
+  padding: 6px 20px;
+  margin-top: 15px;
+  font-size: 1em;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-ubicacion:hover {
+  background: #90b8cf;
+  color: white;
+}
+
+.texto-lugar {
+  font-size: 1.2em;
+  max-width: 80%;
+  line-height: 1.4;
+}
+
+.fecha-countdown {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.fondo4 {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 300px;
+  max-width: 60%;
+  height: auto;
+  z-index: 1;
+  opacity: 0.8;
+}
+
+.fecha {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fila-fecha {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.con-linea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.con-linea::before,
+.con-linea::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 1px;
+  background-color: #90b8cf;
+  margin: 5px 0;
+}
+
+.dia-semana, .anio {
+  font-family: 'Cormorant', serif;
+  font-size: 1.2em;
+  color: black;
+}
+
+.dia-num {
+  font-size: 3em;
+  font-family: 'WindSong', cursive;
+  color: #90b8cf;
+}
+
+.hora-faltan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1px;
+  gap: 80px;
+}
+
+.hora, .faltan {
+  font-family: 'Cormorant', serif;
+  font-size: 1.2em;
+  color: black;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 1.5em;
+  margin-top: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.countdown div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown div span {
+  font-size: 0.9em;
+  font-weight: normal;
+  margin-top: 4px;
+  color: #90b8cf;
+}
+
+.colores-evento, .regalo-evento {
+  height: 100vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.icono-colores, .icono-regalo {
+  background: #90b8cf;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icono-colores img, .icono-regalo img {
+  width: 25px;
+  height: 25px;
+}
+
+.texto-colores, .texto-regalo {
+  font-size: 1.2em;
+  max-width: 80%;
+  line-height: 1.4;
+}
+
+.final {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: url("img/fondo2.png") no-repeat center bottom;
+  background-size: contain;
+  position: relative;
+}
+
+.fecha-lugar {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  font-size: 0.9em;
+  font-family: 'Cormorant', serif;
+  color: black;
+}
+
+.icono-asistencia {
+  background: #90b8cf;
+  border-radius: 50%;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icono-asistencia img {
+  width: 25px;
+  height: 25px;
+}
+
+.texto-final {
+  font-size: 1.2em;
+  max-width: 85%;
+  line-height: 1.4;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.texto-espera {
+  font-size: 1.1em;
+  text-align: center;
+  margin-top: 20px;
+}

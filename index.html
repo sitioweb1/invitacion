@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invitación</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;700&family=WindSong&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mobile-container">
+
+  <!-- Primera pantalla -->
+  <section class="intro">
+    <p class="texto-animado">Gracias le damos a Dios por permitirnos estar aquí para celebrar un año más de tu vida y gracias a ti por llenar de amor y alegría cada espacio con tu existencia.</p>
+    
+    <!-- Control de música -->
+    <div class="control-musica texto-animado">
+      <button class="btn-musica" id="btnMusica">▶</button>
+      <span class="texto-reproduce">Reproduce la canción</span>
+    </div>
+    
+    <audio id="audio" src="img/audio.mp3" loop></audio>
+  </section>
+
+  <!-- Segunda pantalla -->
+  <section class="celebracion-principal">
+    <div class="texto-principal texto-animado">
+      <p>En honor a una gran mujer hoy su esposo, hijos, nuera, yerno y nietos honramos su vida y tenemos el honor de invitarles a la celebración de los</p>
+      <h3>60 años</h3>
+      <p>de</p>
+      <h3>Mildred Liseth Cano Díaz</h3>
+    </div>
+    <img src="img/fondo3.png" alt="Decoración" class="fondo3">
+  </section>
+
+  <!-- Tercera pantalla -->
+  <section class="lugar-evento">
+    <div class="icono-lugar icono-animado">
+      <img src="img/lugar.png" alt="Lugar del evento">
+    </div>
+    <p class="texto-lugar texto-animado">
+      A realizarse en el auditorium Fe y Alegría, salida a Quiché.
+    </p>
+    <a class="btn-ubicacion texto-animado" href="https://www.google.com/maps/dir/?api=1&destination=Auditorium+de+Fe+y+Alegr%C3%ADa,+Uspant%C3%A1n" target="_blank">Ver Ubicación</a>
+  </section>
+
+  <!-- Pantalla 4 -->
+  <section class="fecha-countdown">
+    <img src="img/fondo4.png" alt="Decoración" class="fondo4">
+    <div class="fecha texto-animado">
+      <span class="hora">Los esperamos para celebrar juntos el dia</span>
+      <div class="fila-fecha">
+        <div class="con-linea">
+          <span class="dia-semana">jueves</span>
+        </div>
+        <span class="dia-num">16</span>
+        <div class="con-linea">
+          <span class="anio">octubre</span>
+        </div>
+      </div>
+      <div class="hora-faltan">
+        <span class="hora">del presente año, a las 6:00 pm.</span>
+        <span class="faltan">FALTAN:</span>
+      </div>
+    </div>
+    <div class="countdown texto-animado" id="countdown">Cargando cuenta regresiva...</div>
+  </section>
+
+  <!-- Pantalla 5 -->
+  <section class="colores-evento">
+    <div class="icono-colores icono-animado">
+      <img src="img/colores.png" alt="Colores del evento">
+    </div>
+    <p class="texto-colores texto-animado">
+      Reservamos los colores celeste y azul para la cumpleañera.
+    </p>
+  </section>
+
+  <!-- Nueva Pantalla 5.1 -->
+  <section class="regalo-evento">
+    <div class="icono-regalo icono-animado">
+      <img src="img/regalo.png" alt="Regalo del evento">
+    </div>
+    <p class="texto-regalo texto-animado">
+      Tu presencia es nuestro mejor regalo, pero si deseas realizar un presente, puedes hacerlo a través de un sobre con efectivo que podrás depositar el día de la celebración.
+    </p>
+  </section>
+
+  <!-- Pantalla 6 -->
+  <section class="final">
+    <p class="fecha-lugar texto-animado">Uspantán, octubre de 2025</p>
+    <div class="icono-asistencia icono-animado">
+      <img src="img/asistencia.png" alt="Confirmar asistencia">
+    </div>
+    <p class="texto-final texto-animado">
+      Es muy importante para nosotros que confirmes tu asistencia antes del 5 de octubre
+    </p>
+    <a class="btn-ubicacion texto-animado" href="https://wa.me/50238318723" target="_blank">Confirmar Asistencia aquí</a>
+    <p class="texto-espera texto-animado">
+      Los mejores momentos de la vida merecen ser compartidos, ¡Gracias por acompañarnos!
+    </p>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
